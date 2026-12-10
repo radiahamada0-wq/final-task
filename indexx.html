@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصات التعلم الإلكتروني</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+:root{--bg:#f3f6fb;--surface:#fff;--text:#203047;--muted:#5c6b80;--primary:#3157a4;--accent:#18a6a0;--border:#e3eaf4;--shadow:0 12px 32px rgba(31,55,95,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.9}
+.hero{background:linear-gradient(135deg,#182b58,#3157a4 65%,#18a6a0);color:#fff;padding:22px 5vw 75px}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;max-width:1150px;margin:auto}
+.brand{font-size:1.15rem;font-weight:800;color:#fff;text-decoration:none}
+.nav-links{display:flex;gap:18px;flex-wrap:wrap}
+.nav-links a{color:#eaf1ff;text-decoration:none;font-weight:600}
+.nav-links a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;transition:transform .2s,opacity .2s}
+button:hover{transform:translateY(-2px)}
+.theme-btn{padding:9px 15px;background:#ffffff20;color:#fff;border:1px solid #ffffff55}
+.hero-content{text-align:center;max-width:800px;margin:65px auto 0}
+.eyebrow{display:inline-block;background:#ffffff20;padding:4px 16px;border-radius:50px;font-size:.9rem}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.3;margin:15px 0}
+.hero-content p{font-size:1.15rem;color:#e9efff}
+.primary-btn{background:#fff;color:#24468d;padding:12px 28px;font-weight:800;margin-top:10px}
+.welcome-message{min-height:30px;font-weight:700;color:#fff!important}
+.container{max-width:1050px;margin:-35px auto 55px;padding:0 20px}
+.section-card{background:var(--surface);padding:30px clamp(18px,4vw,42px);border:1px solid var(--border);border-radius:20px;margin:24px 0;box-shadow:var(--shadow)}
+h2{color:var(--primary);margin-top:0;border-right:5px solid var(--accent);padding-right:13px}
+h3{color:var(--primary)}
+p,li{color:var(--muted)}
+li{margin:7px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.feature,.timeline article{background:linear-gradient(145deg,#f7faff,#eef5ff);border:1px solid #e0eafa;border-radius:15px;padding:20px}
+.feature h3,.timeline h3{margin-top:0}
+.timeline{display:grid;gap:15px}
+.conclusion{border-top:5px solid var(--accent)}
+footer{text-align:center;padding:30px 15px;background:#182b58;color:#dce7ff}
+footer p{color:#dce7ff;margin:5px}
+body.dark{--bg:#111827;--surface:#1e293b;--text:#e8eef8;--muted:#c2ccdc;--primary:#8fb4ff;--accent:#52d5c9;--border:#334155;--shadow:0 12px 32px rgba(0,0,0,.22)}
+body.dark .feature,body.dark .timeline article{background:#253449;border-color:#3a4b63}
+body.dark .hero{background:linear-gradient(135deg,#0b1220,#172c4c 65%,#075e59)}
+@media(max-width:700px){.navbar{justify-content:center;text-align:center}.nav-links{justify-content:center}.hero-content{margin-top:40px}.section-card{padding:22px 18px}.container{padding:0 13px}}
+
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <a class="brand" href="#home">📘 التعلم الإلكتروني</a>
+      <div class="nav-links">
+        <a href="#intro">المقدمة</a>
+        <a href="#types">الأنواع</a>
+        <a href="#benefits">المميزات</a>
+        <a href="#challenges">التحديات</a>
+      </div>
+      <button id="themeBtn" class="theme-btn" type="button">🌙 الوضع الليلي</button>
+    </nav>
+    <section id="home" class="hero-content">
+      <span class="eyebrow">بحث تعليمي</span>
+      <h1>منصات التعلم الإلكتروني</h1>
+      <p>التكنولوجيا الحديثة ودورها في تطوير التعليم وإتاحة المعرفة للجميع.</p>
+      <button id="welcomeBtn" class="primary-btn" type="button">رسالة ترحيب</button>
+      <p id="welcomeMessage" class="welcome-message" aria-live="polite"></p>
+    </section>
+  </header>
+
+  <main class="container">
+    <section id="intro" class="section-card">
+      <h2>📖 المقدمة</h2>
+      <p>يشهد العالم في العصر الحالي طفرة تكنولوجية هائلة شملت كافة قطاعات الحياة، وكان للقطاع التعليمي نصيب كبير من هذا التحول الرقمي. لم يعد مفهوم التعليم مقتصرًا على الحضور الفعلي داخل القاعات الدراسية والاعتماد الكلي على الكتب الورقية والأساليب التقليدية في الشرح، بل برزت أنماط تعليمية حديثة تعتمد بشكل مباشر على تقنيات الاتصال والمعلومات، وعلى رأسها منصات التعلم الإلكتروني.</p>
+      <p>ساهمت هذه المنصات في إعادة تشكيل خريطة التعليم على مستوى العالم، وأتاحت فرصًا غير مسبوقة لتجاوز العوائق الجغرافية والزمنية، والوصول إلى المعرفة والخبرات الأكاديمية بسهولة ويسر.</p>
+      <p>يهدف هذا البحث إلى تقديم دراسة شاملة حول منصات التعلم الإلكتروني، بدءًا من تعريفها وتطورها التاريخي، مرورًا بأهم أنواعها ومميزاتها، وصولًا إلى التحديات التي تواجه تطبيقها وكيفية التغلب عليها.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>🎯 أهداف البحث</h2>
+      <ul>
+        <li>التعرف على المفهوم الدقيق لمنصات التعلم الإلكتروني ونشأتها وتطورها.</li>
+        <li>استعراض الأنواع المختلفة للمنصات التعليمية والفرق بينها.</li>
+        <li>إبراز أهم الفوائد والمميزات التي تقدمها للطالب والمعلم والمؤسسة التعليمية.</li>
+        <li>مناقشة أبرز التحديات التقنية والتربوية التي تواجه التعليم الإلكتروني.</li>
+        <li>تقديم تصور شامل حول مستقبل منصات التعلم الإلكتروني والحلول المقترحة لتطويرها.</li>
+      </ul>
+    </section>
+
+    <section id="types" class="section-card">
+      <h2>💻 مفهوم منصات التعلم الإلكتروني</h2>
+      <p>يمكن تعريف منصات التعلم الإلكتروني بأنها منظومات برمجية تفاعلية متكاملة تُدار عبر شبكة الإنترنت، وتُصمم خصيصًا لتقديم المحتوى التعليمي وإدارة الأنشطة والأعمال الأكاديمية، وتسهيل عملية التواصل والتفاعل بين المعلم والطلاب وبين الطلاب أنفسهم.</p>
+      <p>تتضمن هذه المنصات أدوات متعددة مثل قاعات الشرح الافتراضية، ومساحات رفع الملفات، وأنظمة الاختبارات الإلكترونية، ومنتديات النقاش، وأدوات متابعة الحضور والغياب والدرجات.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>🕰️ النشأة والتطور التاريخي</h2>
+      <div class="timeline">
+        <article><h3>المرحلة الأولى: التعليم عن بُعد التقليدي</h3><p>بدأ في منتصف القرن الماضي من خلال المراسلات البريدية، ثم برامج التلفزيون والراديو التعليمية.</p></article>
+        <article><h3>المرحلة الثانية: ظهور الحاسوب</h3><p>مع ظهور أقراص الكمبيوتر والشبكات المحلية، بدأت الاستفادة من البرامج التعليمية والوسائط المتعددة.</p></article>
+        <article><h3>المرحلة الثالثة: انتشار الإنترنت</h3><p>أدى انتشار الإنترنت ونظم إدارة التعلم إلى ظهور منصات متكاملة مثل Moodle وBlackboard.</p></article>
+        <article><h3>المرحلة الرابعة: المنصات السحابية والتعلم المفتوح</h3><p>شهدت السنوات الأخيرة تطور منصات الكورسات الجماعية المفتوحة والاعتماد على الذكاء الاصطناعي والتطبيقات السحابية.</p></article>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>🧩 أنواع منصات التعلم الإلكتروني</h2>
+      <div class="grid">
+        <article class="feature"><h3>أنظمة إدارة التعلم (LMS)</h3><p>تستخدمها المدارس والجامعات لإدارة المقررات الدراسية الرسمية، ومن أمثلتها Moodle وBlackboard وGoogle Classroom.</p></article>
+        <article class="feature"><h3>المساقات المفتوحة عبر الإنترنت (MOOCs)</h3><p>تقدم دورات وبرامج تعليمية متاحة للجميع في مجالات متعددة، مثل Coursera وedX.</p></article>
+        <article class="feature"><h3>منصات التعليم التفاعلي والتدريب المباشر</h3><p>تعتمد على المحاضرات المباشرة والتفاعل في الوقت نفسه، مثل Zoom وMicrosoft Teams.</p></article>
+      </div>
+    </section>
+
+    <section id="benefits" class="section-card">
+      <h2>✨ مميزات وفوائد منصات التعلم الإلكتروني</h2>
+      <h3>بالنسبة للطلاب</h3>
+      <ul>
+        <li>المرونة والحرية المكانية والزمانية وإمكانية الوصول للمحتوى في أي وقت.</li>
+        <li>مراعاة الفروق الفردية وسرعة التعلم والاستيعاب الخاصة بكل طالب.</li>
+        <li>تنوع وسائل الشرح مثل الفيديو والصوت والصور التفاعلية والاختبارات.</li>
+        <li>تطوير المهارات التقنية والرقمية المطلوبة لسوق العمل.</li>
+      </ul>
+      <h3>بالنسبة للمعلمين</h3>
+      <ul>
+        <li>سهولة تنظيم وتحديث المناهج والملفات المرفقة.</li>
+        <li>التصحيح والتقييم الآلي للاختبارات وتحليل النتائج.</li>
+        <li>التواصل المباشر والفعال مع الطلاب وإدارة النقاشات.</li>
+      </ul>
+      <h3>بالنسبة للمؤسسات التعليمية</h3>
+      <ul>
+        <li>خفض التكاليف التشغيلية وتقليل الإنفاق على الطباعة والأوراق والصيانة.</li>
+        <li>زيادة الطاقة الاستيعابية وإتاحة التعليم لأعداد كبيرة دون التوسع في المباني.</li>
+      </ul>
+    </section>
+
+    <section id="challenges" class="section-card">
+      <h2>⚠️ التحديات والسلبيات</h2>
+      <div class="grid">
+        <article class="feature"><h3>التحديات التقنية والبنية التحتية</h3><p>ضعف أو انقطاع الاتصال بالإنترنت، وارتفاع تكلفة الأجهزة، وعدم توفرها لدى بعض الأسر.</p></article>
+        <article class="feature"><h3>التحديات التربوية والسلوكية</h3><p>الحاجة إلى الانضباط الذاتي، واحتمال التشتت أو التسويف، وقلة التفاعل الاجتماعي المباشر.</p></article>
+        <article class="feature"><h3>التقييم والأمان</h3><p>صعوبة ضمان النزاهة في الاختبارات الإلكترونية، والحاجة إلى حماية البيانات من الاختراق أو التسريب.</p></article>
+      </div>
+    </section>
+
+    <section class="section-card conclusion">
+      <h2>📝 الخاتمة</h2>
+      <p>أصبحت منصات التعلم الإلكتروني واقعًا أساسيًا في المنظومة التعليمية العالمية، وليست مجرد خيار ثانوي أو أداة تكميلية. وقد ساهمت في تسهيل نقل المعرفة وتوسيع نطاق الاستفادة منها، رغم التحديات التقنية والسلوكية التي تتطلب حلولًا مستمرة واستراتيجيات تربوية حديثة. ويتجه المستقبل نحو مزيد من التكامل بين التعليم الحضوري والافتراضي، بما يتيح بناء بيئة تعليمية مرنة وشاملة وقادرة على مواكبة متطلبات العصر.</p>
+    </section>
+
+    <section class="section-card">
+      <h2>📚 قائمة المراجع</h2>
+      <ol>
+        <li>أحمد، محمد عبد الحميد (2020). التعليم الإلكتروني وتقنيات التعليم الحديثة. دار الفكر العربي، القاهرة.</li>
+        <li>الطائي، إبراهيم حسن (2021). تكنولوجيا التعليم المعاصر وتطبيقات أنظمة التعلم الافتراضية. دار النخبة، عمان.</li>
+        <li>سالم، السيد عبد القادر (2022). منصات التعلم المفتوح وأثرها في تحسين جودة التعليم العالي. مجلة دراسات العلوم التربوية.</li>
+        <li>اليونسكو (2023). تقرير التكنولوجيا في التعليم: بناء بيئات تعلم شاملة ومرنة.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer><p>إعداد الطالبة: راضية محمد عطية عبد العزيز</p><p>الرقم الجامعي: 2500057</p><p>© 2026 — صفحة بحثية عن منصات التعلم الإلكتروني</p></footer>
+  <script>
+const welcomeBtn = document.getElementById('welcomeBtn');
+const welcomeMessage = document.getElementById('welcomeMessage');
+const themeBtn = document.getElementById('themeBtn');
+
+welcomeBtn.addEventListener('click', () => {
+  welcomeMessage.textContent = 'أهلاً وسهلاً بك في بحث منصات التعلم الإلكتروني! نتمنى لك قراءة ممتعة ومفيدة 🌷';
+});
+
+themeBtn.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+  const darkModeEnabled = document.body.classList.contains('dark');
+  themeBtn.textContent = darkModeEnabled ? '☀️ الوضع النهاري' : '🌙 الوضع الليلي';
+});
+
+  </script>
+</body>
+</html>
